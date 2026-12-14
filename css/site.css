@@ -512,3 +512,6 @@ html.js-anim .hero-inner>*:nth-child(5){animation-delay:.16s}
 .svc-media img,.feature-media img,.gallery-item img,.area-photo img{transition-duration:.25s}
 .faq-icon::before,.faq-icon::after,.nav a,.nav-phone,.svc-link::after,.area-link::after{transition-duration:.1s}
 .to-top{transition:opacity .12s,transform .12s,visibility .12s}
+/* Builders panel photo: keep the main van and logo in frame at every width */
+.builder-panel>img{object-position:22% 60%}
+@media (max-width:1040px){.builder-panel>img{object-position:center 60%;max-height:360px}}

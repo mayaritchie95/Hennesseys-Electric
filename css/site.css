@@ -498,3 +498,17 @@ html{scroll-padding-bottom:24px}
 /* Header now sits in the page flow, so heroes no longer need room under it */
 .hero{min-height:clamp(520px,78vh,760px);padding:clamp(4rem,9vh,6rem) 0 clamp(6rem,11vh,8rem)}
 .page-hero{padding-top:clamp(3rem,6vw,4.5rem)}
+
+/* Faster motion: roughly twice as quick everywhere */
+html.js-anim [data-reveal]{transform:translateY(12px)}
+html.js-anim [data-reveal].is-visible{transition:opacity .22s cubic-bezier(.2,.7,.2,1),transform .22s cubic-bezier(.2,.7,.2,1)}
+html.js-anim .hero-inner>*{animation-duration:.25s}
+html.js-anim .hero-inner>*:nth-child(2){animation-delay:.04s}
+html.js-anim .hero-inner>*:nth-child(3){animation-delay:.08s}
+html.js-anim .hero-inner>*:nth-child(4){animation-delay:.12s}
+html.js-anim .hero-inner>*:nth-child(5){animation-delay:.16s}
+.btn{transition:background .12s,border-color .12s,transform .12s,box-shadow .12s}
+.svc-card,.area-card,.feature-card,.gallery-item,.faq-item{transition-duration:.12s}
+.svc-media img,.feature-media img,.gallery-item img,.area-photo img{transition-duration:.25s}
+.faq-icon::before,.faq-icon::after,.nav a,.nav-phone,.svc-link::after,.area-link::after{transition-duration:.1s}
+.to-top{transition:opacity .12s,transform .12s,visibility .12s}

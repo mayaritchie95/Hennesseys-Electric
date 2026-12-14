@@ -45,7 +45,7 @@
   if (document.documentElement.classList.contains('js-anim') && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver(entries => entries.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
-    }), { rootMargin: '0px 0px -8% 0px' });
+    }), { rootMargin: '0px 0px 8% 0px' });
     reveals.forEach(el => io.observe(el));
   } else reveals.forEach(el => el.classList.add('is-visible'));
 
